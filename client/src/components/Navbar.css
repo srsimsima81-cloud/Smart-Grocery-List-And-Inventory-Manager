@@ -1,0 +1,29 @@
+.navbar{
+  height:70px;
+
+  background:#0A0A0A;
+
+  border-bottom:2px solid #39FF14;
+
+  display:flex;
+
+  justify-content:center;   /* Horizontal center */
+  align-items:center;       /* Vertical center */
+
+  box-shadow:0 0 15px #39FF14;
+}
+
+.navbar-content{
+  text-align:center;
+}
+
+.navbar h2{
+  color:#D4FF00;
+  margin:0;
+}
+
+.navbar small{
+  color:white;
+  display:block;
+  margin-top:2px;
+}
